@@ -1,17 +1,19 @@
 # PlantPal
-PlantPal helps plant owners keep their indoor greenery healthy and thriving. 
-Users can log symptoms like yellowing leaves or drooping stems to get quick care tips and solutions. 
-It also features a growth journal to track how your plants progress over time.
 
-# PantryPal
-PantryPal helps users track their fridge and pantry expiration dates in one place.
-It alerts them before food spoils so they can use ingredients on time and reduce household food waste.
-Users can easily log grocery items, view upcoming expirations, and get quick meal ideas for items expiring soon.
+PlantPal is a mobile app design that helps busy plant owners remember when to water their plants and find care tips in one place.
 
+## Prototype
+https://www.figma.com/proto/lVzmsjIawW4T4Zjm0lr7hv/PlantPal?node-id=6-217&starting-point-node-id=6-217
 
-# PlantPal
-PlantPal is a web app that helps plant owners keep their plants healthy and well watered.
-Users can record the soil moisture of each plant and see which plants need water right away.
-Main features: plant list, moisture tracking, and watering reminders.
-It solves the problem of forgetting to water plants or watering them too much.
-Built with JavaScript and Node.js, with Git and GitHub used for team collaboration.
+## Features
+- Plant list with watering reminders
+- Care details for each plant
+- Add plant form
+- Watering schedule
+- Empty and no-connection screens
+
+## User Testing
+Our tester, who is not part of our group, found that other plants showed the same details as Monstera, the Add Plant form could not be filled, and the search bar is not working.
+
+## Fixes
+We gave Snake Plant and Pothos their own detail screens, made the form filled with sample values when tapped, and added a sample search result.
