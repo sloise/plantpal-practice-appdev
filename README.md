@@ -17,3 +17,9 @@ Our tester, who is not part of our group, found that other plants showed the sam
 
 ## Fixes
 We gave Snake Plant and Pothos their own detail screens, made the form filled with sample values when tapped, and added a sample search result.
+
+## Challenge Task: Onboarding
+We designed a 3-screen onboarding flow for first-time users and added it to the prototype.
+
+## Onboarding Flow View
+(https://www.figma.com/proto/lVzmsjIawW4T4Zjm0lr7hv/PlantPal?node-id=102-108&starting-point-node-id=102-108)
