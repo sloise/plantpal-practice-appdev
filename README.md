@@ -3,7 +3,7 @@
 PlantPal is a mobile app design that helps busy plant owners remember when to water their plants and find care tips in one place.
 
 ## Prototype
-https://www.figma.com/proto/lVzmsjIawW4T4Zjm0lr7hv/PlantPal?node-id=6-217&starting-point-node-id=6-217
+[https://www.figma.com/proto/lVzmsjIawW4T4Zjm0lr7hv/PlantPal?node-id=6-217&starting-point-node-id=6-217](https://www.figma.com/design/lVzmsjIawW4T4Zjm0lr7hv/PlantPal?node-id=6-2&t=lOHyKsM4Jg8a0i92-1)
 
 ## Features
 - Plant list with watering reminders
